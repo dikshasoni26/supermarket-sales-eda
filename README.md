@@ -109,7 +109,7 @@ Female customers and Member customers had higher average transaction values in t
 Overall, this project helped me develop practical skills in data exploration, data manipulation, grouping, aggregation, and visualization using Python. It also helped me understand customer purchasing behaviour and identify useful patterns in supermarket sales data.
 
 ## 📁 Repository Contents
-
+- `supermarket_sales - Sheet1.csv` - The dataset CSV file.
 - `Supermarket_Sales_Analysis.ipynb` – Jupyter Notebook containing the completed analysis.
 - `README.md` – Project documentation.
 - `sales_by_productline.png` – Product line sales visualization.
